@@ -40,10 +40,6 @@
 (require 'glint-ts-mode)
 (require 'glint-ts-mode-lsp)
 
-(defun jku/glint-ts-mode-disable-lsp-completion ()
-  "Use Glint LSP without completion."
-  (setq-local lsp-completion-provider 'none))
-
 (defun jku/glint-ts-mode-ensure-lsp ()
   "Start Glint LSP when glint-language-server is available."
   (condition-case nil
@@ -52,7 +48,6 @@
                (lsp)))
     (error nil)))
 
-(add-hook 'glint-ts-mode-hook #'jku/glint-ts-mode-disable-lsp-completion)
 (add-hook 'glint-ts-mode-hook #'glint-ts-mode-lsp--disable-ts-ls)
 (add-hook 'glint-ts-mode-hook #'jku/glint-ts-mode-ensure-lsp)
 (add-to-list 'lsp-disabled-clients 'semgrep-ls t)

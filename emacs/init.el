@@ -15,7 +15,7 @@
  '(custom-enabled-themes '(modus-vivendi))
  '(font-use-system-font t)
  '(menu-bar-mode t)
- '(package-selected-packages '(glnt-ts-mode puppet-mode))
+ '(package-selected-packages '(glnt-ts-mode json-mode puppet-mode))
  '(package-vc-selected-packages
    '((glnt-ts-mode :vc-backend Git :url
 		   "https://github.com/overcast-software/glnt-ts-mode")))
