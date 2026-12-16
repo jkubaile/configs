@@ -33,3 +33,6 @@
  ;; If there is more than one, they won't work right.
  )
 (put 'scroll-left 'disabled nil)
+
+;; Unmodified buffers reload when the file changes on disk; modified ones are left alone.
+(global-auto-revert-mode 1)
