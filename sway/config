@@ -313,3 +313,8 @@ exec kanshi
 exec waybar
 exec nm-applet --indicator
 # exec --no-startup-id pasystray
+# notifications: swaync (not mako/dunst — only one daemon on org.freedesktop.Notifications)
+# --skip-system-css: Package hat kein /etc/xdg/swaync; sonst Adwaita-Grau
+# exec_always: auch nach swaymsg reload
+exec_always sh -c 'pkill -x mako; pkill -x dunst; pgrep -x swaync >/dev/null || swaync --skip-system-css -s "$HOME/.config/swaync/style.css" -c "$HOME/.config/swaync/config.json"'
+bindsym $mod+n exec swaync-client -t -sw
