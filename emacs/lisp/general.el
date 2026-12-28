@@ -22,7 +22,7 @@
 
 
 (add-to-list 'auto-mode-alist '("\\.hbs\\'" . handlebars-mode))
-(add-to-list 'auto-mode-alist '("\\.json\\'" . prettier-js-mode))
+(add-to-list 'auto-mode-alist '("\\.json\\'" . json-mode))
 (add-to-list 'auto-mode-alist '("\\.mjs\\'" . js-mode))
 (add-to-list 'auto-mode-alist '("\\.cjs\\'" . js-mode))
 (add-to-list 'auto-mode-alist '("\\.gjs\\'" . glint-ts-mode))
@@ -37,6 +37,7 @@
 (add-hook 'html-mode-hook 'prettier-mode)
 (add-hook 'markdown-mode-hook 'prettier-mode)
 (add-hook 'css-mode-hook 'prettier-mode)
+(add-hook 'json-mode-hook 'prettier-js-mode)
 (require 'glint-ts-mode)
 (require 'glint-ts-mode-lsp)
 
